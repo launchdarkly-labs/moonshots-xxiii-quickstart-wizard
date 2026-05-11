@@ -52,9 +52,9 @@ npx @launchdarkly/setup
          │
          ▼
 ┌─────────────────────┐     ┌─────────────────────────┐
-│  3. Detect stack    │────▶│ Auto-detected?  No       │
-│                     │     │ → Manual SDK picker       │
-│  React / Next.js /  │     │   or skip (docs link)    │
+│  3. Detect stack    │────▶│ Auto-detected?  No      │
+│                     │     │ → Manual SDK picker     |
+│  React / Next.js /  │     │   or skip (docs link)   │
 │  Node / Python /    │     └──────────────┬──────────┘
 │  Go / Java          │                    │
 └────────┬────────────┘                    │
